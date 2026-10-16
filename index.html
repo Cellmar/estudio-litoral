@@ -301,6 +301,7 @@
       <a href="#urgencias">Urgente</a>
       <a href="#equipo">Quién te atiende</a>
       <a href="#areas">Áreas</a>
+      <a href="#gestoria">Gestoría</a>
       <a href="#faqs">Inquietudes</a>
       <a href="catalogo.html">Honorarios</a>
       <a href="#contacto">Contacto</a>
@@ -316,6 +317,7 @@
     <a href="#urgencias" onclick="toggleMenu()">Urgente</a>
     <a href="#equipo" onclick="toggleMenu()">Quién te atiende</a>
     <a href="#areas" onclick="toggleMenu()">Áreas</a>
+      <a href="#gestoria" onclick="toggleMenu()">Gestoría</a>
     <a href="#faqs" onclick="toggleMenu()">Inquietudes</a>
     <a href="catalogo.html">Honorarios</a>
     <a href="#contacto" onclick="toggleMenu()">Contacto</a>
@@ -477,6 +479,162 @@
   </div>
 </section>
 
+<section id="gestoria" class="el-gest" aria-labelledby="gestoria-titulo">
+  <style>
+    .el-gest{--navy:var(--teal-deep);--river:var(--teal);--brass:var(--coral);--brass-ink:var(--teal-deep);--bg:var(--paper);--muted:var(--ink-soft);--wa:#1f9d55;--on-navy:#fff;padding:56px 16px;background:var(--surface,#fff);color:var(--ink,#122036);font-family:'Inter',sans-serif}
+    .el-gest .wrap{max-width:1080px;margin:0 auto}
+    .el-gest .kicker{display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-ink,#7a5413);background:color-mix(in srgb,var(--brass,#b9852b) 16%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+    .el-gest h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,3.5vw,2.2rem);margin:0 0 10px}
+    .el-gest .lead{color:var(--muted,#52627a);max-width:760px;margin:0 0 26px;line-height:1.55}
+    .el-gest .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+    .el-gest .card{background:var(--bg,#eef2f6);border:1px solid var(--line,#d3dce7);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+    .el-gest .card h3{font-family:'Fraunces',serif;font-size:1.08rem;margin:0}
+    .el-gest .card p{margin:0;line-height:1.45;font-size:.95rem}
+    .el-gest .card .ej{color:var(--muted,#52627a);font-size:.88rem}
+    .el-gest .card .precio{margin-top:auto;font-weight:700;color:var(--navy,#13284a)}
+    .el-gest .card a{color:var(--river,#2b6f8f);font-weight:600;text-decoration:none}
+    .el-gest .card.destacada{border:2px solid var(--brass,#b9852b);background:var(--surface,#fff)}
+    .el-gest .badge{align-self:flex-start;font-size:.75rem;font-weight:700;background:var(--brass,#b9852b);color:#fff;padding:3px 9px;border-radius:999px}
+    .el-gest .nota{font-size:.82rem;color:var(--muted,#52627a);margin-top:16px}
+  </style>
+  <div class="wrap">
+    <span class="kicker">Nuevo · Gestoría legal</span>
+    <h2 id="gestoria-titulo">Trámites y certificados, sin que pierdas el día</h2>
+    <p class="lead">Pedimos los informes y certificados por vos, te los explicamos en criollo y te decimos si hay algo que te tenga que preocupar. Todo por WhatsApp y con la firma de un abogado.</p>
+
+    <div class="grid">
+      <article class="card destacada">
+        <span class="badge">Antes de comprar o alquilar</span>
+        <h3>Chequeo legal de una propiedad</h3>
+        <p>Informe de dominio + inhibiciones del vendedor en el Registro de la Propiedad bonaerense, con nuestra lectura de los resultados.</p>
+        <p class="ej">Ej.: vas a firmar un boleto y querés saber si el lote está a nombre de quien te lo vende y si tiene embargos.</p>
+        <p class="precio">2,5 Jus + tasas del Registro</p>
+        <a href="https://wa.me/5491134242423?text=Hola%2C%20quiero%20un%20chequeo%20legal%20de%20una%20propiedad">Pedirlo →</a>
+      </article>
+
+      <article class="card">
+        <h3>Informe de dominio</h3>
+        <p>Titularidad, gravámenes (hipotecas, embargos) y restricciones de un inmueble de la Provincia de Buenos Aires.</p>
+        <p class="ej">Ej.: sucesiones, compras, divisiones de bienes.</p>
+        <p class="precio">1 Jus + tasas del Registro</p>
+        <a href="https://wa.me/5491134242423?text=Hola%2C%20necesito%20un%20informe%20de%20dominio">Consultar →</a>
+      </article>
+
+      <article class="card">
+        <h3>Informe de inhibiciones</h3>
+        <p>Anotaciones personales: si una persona tiene inhibiciones que le impidan vender o gravar sus bienes.</p>
+        <p class="ej">Ej.: antes de hacer un negocio con alguien, o para saber si te inhibieron a vos.</p>
+        <p class="precio">1 Jus + tasas del Registro</p>
+        <a href="https://wa.me/5491134242423?text=Hola%2C%20necesito%20un%20informe%20de%20inhibiciones">Consultar →</a>
+      </article>
+
+      <article class="card">
+        <h3>Telegrama laboral o carta documento</h3>
+        <p>Lo redactamos para que no se te escape nada, te decimos cómo despacharlo y seguimos el envío hasta que se entrega.</p>
+        <p class="ej">Ej.: intimar el pago de la liquidación, reclamar los certificados de trabajo, responder una carta de tu empleador.</p>
+        <p class="precio">Telegrama 1 Jus · Carta documento 1,5 Jus</p>
+        <a href="https://wa.me/5491134242423?text=Hola%2C%20necesito%20mandar%20un%20telegrama%20o%20carta%20documento">Consultar →</a>
+      </article>
+
+      <article class="card">
+        <h3>Antecedentes penales</h3>
+        <p>Te orientamos con el certificado y, si ya cumpliste la pena o venció el plazo, pedimos que se actualicen o caduquen tus registros.</p>
+        <p class="ej">Ej.: una condena vieja que te sigue apareciendo y te frena un trabajo.</p>
+        <p class="precio">Se cotiza según la causa</p>
+        <a href="https://wa.me/5491134242423?text=Hola%2C%20quiero%20consultar%20por%20mis%20antecedentes">Consultar →</a>
+      </article>
+
+      <article class="card">
+        <h3>Seguimiento de expedientes</h3>
+        <p>Revisamos cómo está tu causa en los portales judiciales y te contamos en qué anda y qué sigue.</p>
+        <p class="ej">Ej.: tenés una causa iniciada hace años y no sabés en qué quedó.</p>
+        <p class="precio">1 Jus por informe</p>
+        <a href="https://wa.me/5491134242423?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20est%C3%A1%20mi%20causa">Consultar →</a>
+      </article>
+    </div>
+
+    <p class="nota">Valores orientativos en Jus (valor actual $53.232). Las tasas registrales, de Correo y sellados se pagan aparte y te los detallamos antes de empezar; se pueden abonar por tramos.</p>
+  </div>
+</section>
+
+<section id="guia-animal" class="el-guia" aria-labelledby="guia-animal-titulo">
+  <style>
+    .el-guia{--navy:var(--teal-deep);--river:var(--teal);--brass:var(--coral);--brass-ink:var(--teal-deep);--bg:var(--paper);--muted:var(--ink-soft);--wa:#1f9d55;--on-navy:#fff;padding:56px 16px;background:var(--bg,#eef2f6);color:var(--ink,#122036);font-family:'Inter',sans-serif}
+    .el-guia .wrap{max-width:1080px;margin:0 auto}
+    .el-guia .kicker{display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-ink,#7a5413);background:color-mix(in srgb,var(--brass,#b9852b) 16%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+    .el-guia h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,3.5vw,2.2rem);margin:0 0 10px;color:var(--ink,#122036)}
+    .el-guia .lead{color:var(--muted,#52627a);max-width:760px;margin:0 0 24px;line-height:1.55}
+    .el-guia .pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 28px;padding:0;list-style:none;counter-reset:p}
+    .el-guia .pasos li{counter-increment:p;background:var(--surface,#fff);border:1px solid var(--line,#d3dce7);border-radius:14px;padding:14px 16px 14px 52px;position:relative;line-height:1.45}
+    .el-guia .pasos li::before{content:counter(p);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--navy,#13284a);color:var(--on-navy,#f2f5fa);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+    .el-guia .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .el-guia .card{background:var(--surface,#fff);border:1px solid var(--line,#d3dce7);border-radius:16px;padding:18px;border-top:4px solid var(--river,#2b6f8f)}
+    .el-guia .card.fiscal{border-top-color:var(--navy,#13284a)}
+    .el-guia .card.muni{border-top-color:var(--brass,#b9852b)}
+    .el-guia .card h3{font-family:'Fraunces',serif;font-size:1.1rem;margin:0 0 4px}
+    .el-guia .card .cuando{font-size:.85rem;color:var(--muted,#52627a);margin:0 0 10px}
+    .el-guia .card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.95rem;line-height:1.4}
+    .el-guia .card a{color:var(--river,#2b6f8f);font-weight:600;text-decoration:none;word-break:break-word}
+    .el-guia .card a:hover{text-decoration:underline}
+    .el-guia .cta{margin-top:28px;background:var(--navy,#13284a);color:var(--on-navy,#f2f5fa);border-radius:18px;padding:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+    .el-guia .cta p{margin:0;max-width:640px;line-height:1.5}
+    .el-guia .cta a{background:var(--wa,#1f9d55);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;white-space:nowrap}
+    .el-guia .fuente{font-size:.8rem;color:var(--muted,#52627a);margin-top:14px}
+  </style>
+  <div class="wrap">
+    <span class="kicker">Guía útil · Escobar</span>
+    <h2 id="guia-animal-titulo">Maltrato animal: dónde y cómo denunciar</h2>
+    <p class="lead">Publicarlo en redes no alcanza para que intervenga la Justicia. El maltrato y la crueldad animal son delitos (Ley 14.346), y para que se pueda rescatar al animal y sancionar al responsable hace falta una denuncia formal con pruebas.</p>
+
+    <ol class="pasos">
+      <li><strong>Juntá pruebas:</strong> fotos, videos, testigos, el domicilio exacto y los datos de quien lo hace.</li>
+      <li><strong>Si es posible,</strong> hablá primero con el tenedor: a veces es desconocimiento.</li>
+      <li><strong>Si el maltrato o el abandono siguen,</strong> hacé la denuncia penal ante la policía o la fiscalía.</li>
+      <li><strong>Pensá en un hogar de tránsito:</strong> si la Justicia ordena el secuestro del animal, hay que tener dónde alojarlo.</li>
+    </ol>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Policía · las 24 horas</h3>
+        <p class="cuando">Cualquier comisaría del partido de Escobar, o la Policía Rural.</p>
+        <ul>
+          <li>Policía Rural de Escobar: Paseo Mendoza e Independencia, Ing. Maschwitz</li>
+          <li>WhatsApp: <a href="https://wa.me/5491124397820" target="_blank" rel="noopener">11 2439-7820</a></li>
+          <li>Correo: <a href="mailto:cprescobar@gmail.com">cprescobar@gmail.com</a></li>
+        </ul>
+      </article>
+
+      <article class="card fiscal">
+        <h3>Fiscalías · lunes a viernes de 8 a 14</h3>
+        <p class="cuando">Para llevar el caso directo a la Justicia.</p>
+        <ul>
+          <li><strong>Ayudantía Fiscal Maquinista Savio:</strong> Independencia 145 (e/ Chaco y Santa Fe) · <a href="tel:+543484465348">0348 446-5348</a> · <a href="mailto:ayufis.zc.ms@mpba.gov.ar">ayufis.zc.ms@mpba.gov.ar</a></li>
+          <li><strong>Ayudantía Fiscal Garín:</strong> Pte. Perón 869, 1° piso (e/ Libertad y Cigliutti) · <a href="tel:+543484472477">0348 447-2477</a> · <a href="mailto:ayufis.zc.ga@mpba.gov.ar">ayufis.zc.ga@mpba.gov.ar</a></li>
+          <li><strong>Fiscalía Descentralizada de Escobar:</strong> Bv. Cervantes 415, esq. Felipe Boero, 6° piso · <a href="mailto:denunciaszarate@mpba.gov.ar">denunciaszarate@mpba.gov.ar</a></li>
+        </ul>
+      </article>
+
+      <article class="card muni">
+        <h3>Municipio y Zoonosis</h3>
+        <p class="cuando">Reclamo administrativo con número de seguimiento y orientación.</p>
+        <ul>
+          <li>Atención al Vecino: <a href="tel:147">147</a> · <a href="tel:08008882353">0800-888-2353</a></li>
+          <li>Chatbot Flora · <a href="mailto:atv@escobar.gob.ar">atv@escobar.gob.ar</a></li>
+          <li>Presencial: Hipólito Yrigoyen 645, Belén de Escobar</li>
+          <li>Zoonosis: WhatsApp <a href="https://wa.me/5491176083176" target="_blank" rel="noopener">11 7608-3176</a> · Instagram <a href="https://instagram.com/zoonosisescobar" target="_blank" rel="noopener">@zoonosisescobar</a></li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="cta">
+      <p><strong>¿Necesitás que alguien te acompañe con la denuncia?</strong> Te ayudamos a armarla con las pruebas, a presentarla y a seguirla en la fiscalía.</p>
+      <a href="https://wa.me/5491134242423?text=Hola%2C%20quiero%20consultar%20por%20una%20denuncia%20de%20maltrato%20animal" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+    </div>
+
+    <p class="fuente">Datos de contacto publicados por El Diario (Escobar) el 16/10/2026. Pueden cambiar: verificalos antes de concurrir. Información general, no reemplaza una consulta profesional.</p>
+  </div>
+</section>
+
 <section class="faqs" id="faqs">
   <div class="wrap">
     <h2>Lo que la gente se pregunta antes de consultar</h2>
@@ -599,6 +757,26 @@
       </div>
       <a class="btn-white" href="https://wa.me/5491134242423" target="_blank" rel="noopener">+54 9 11 3424-2423</a>
     </div>
+  </div>
+</section>
+
+<section id="compartir" class="el-share" aria-label="Compartí Estudio Litoral">
+  <style>
+    .el-share{--navy:var(--teal-deep);--river:var(--teal);--brass:var(--coral);--brass-ink:var(--teal-deep);--bg:var(--paper);--muted:var(--ink-soft);--wa:#1f9d55;--on-navy:#fff;padding:40px 16px;background:var(--navy,#13284a);color:var(--on-navy,#f2f5fa);font-family:'Inter',sans-serif;text-align:center}
+    .el-share h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);margin:0 0 6px}
+    .el-share p{margin:0 0 18px;color:#c9d4e4}
+    .el-share .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:22px}
+    .el-share a{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;font-size:.95rem}
+    .el-share svg{width:18px;height:18px;fill:currentColor}
+    .el-share .x{background:#000}.el-share .fb{background:#1877f2}.el-share .tg{background:#229ed9}.el-share .wa{background:var(--wa,#1f9d55)}
+  </style>
+  <h2>¿Conocés a alguien que lo necesite?</h2>
+  <p>Compartí el estudio en un toque.</p>
+  <div class="row">
+    <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=Estudio%20Litoral%20%E2%80%93%20Asesoramiento%20legal%20en%20Escobar%20y%20Zona%20Norte%3A%20penal%2C%20familia%2C%20laboral%2C%20sucesiones%20y%20gestor%C3%ADa.%20https%3A%2F%2Fcellmar.github.io%2Festudio-litoral%2F">WhatsApp</a>
+    <a class="fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcellmar.github.io%2Festudio-litoral%2F">Facebook</a>
+    <a class="x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Estudio%20Litoral%20%E2%80%93%20Asesoramiento%20legal%20en%20Escobar%20y%20Zona%20Norte.%20Consultas%20por%20WhatsApp%20%F0%9F%91%87&url=https%3A%2F%2Fcellmar.github.io%2Festudio-litoral%2F">X</a>
+    <a class="tg" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fcellmar.github.io%2Festudio-litoral%2F&text=Estudio%20Litoral%20%E2%80%93%20Asesoramiento%20legal%20en%20Escobar%20y%20Zona%20Norte">Telegram</a>
   </div>
 </section>
 
